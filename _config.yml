@@ -1,0 +1,26 @@
+title: The Unmoored Self
+description: >-
+  Media, Meaning, and the Crisis of Modern Communal Life — an essay, a
+  briefing suite for builders of social software, and its sources.
+author: Peter Wang
+
+# GitHub Pages / Jekyll settings
+theme: jekyll-theme-minimal
+markdown: kramdown
+
+plugins:
+  - jekyll-relative-links
+
+# Convert relative .md links to .html so the corpus's internal links work
+# both on github.com (native markdown rendering) and on the published site.
+relative_links:
+  enabled: true
+  collections: true
+
+include:
+  - README.md
+
+# Keep working artifacts out of the published site if desired; comment out
+# any of these to publish them.
+exclude:
+  - references/dweb-2019-privacy-talk.wav

@@ -1,0 +1,13 @@
+# Sibling project working checkout — published separately at github.com/pzwang/lostweb
+the-lost-web/
+
+# macOS
+.DS_Store
+
+# Jekyll build artifacts
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# PDF build workdir
+build/
