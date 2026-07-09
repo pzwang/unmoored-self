@@ -1,0 +1,43 @@
+# Sidebar table of contents. `sub: true` indents an entry under the one above.
+- title: Home
+  url: /
+
+- title: The Essay
+  url: /the-unmoored-self.html
+
+- title: "The Briefing"
+  url: /briefing/00-overview.html
+- title: "1 · Collapse of Distance"
+  url: /briefing/01-the-collapse-of-distance.html
+  sub: true
+- title: "2 · Self Without a Floor"
+  url: /briefing/02-the-self-without-a-floor.html
+  sub: true
+- title: "3 · Simulacrum Engine"
+  url: /briefing/03-the-simulacrum-engine.html
+  sub: true
+- title: "4 · Interventions & Limits"
+  url: /briefing/04-interventions-and-their-limits.html
+  sub: true
+- title: "5 · The Choice Trap"
+  url: /briefing/05-the-choice-trap.html
+  sub: true
+- title: "6 · The Convergence"
+  url: /briefing/06-the-convergence.html
+  sub: true
+- title: "7 · Design Implications"
+  url: /briefing/07-design-implications.html
+  sub: true
+
+- title: Audio Mini-Book
+  url: /briefing/transcript-audio-minibook.html
+
+- title: Sources & References
+  url: /references/README.html
+
+- title: PDF Edition
+  url: /unmoored-self.pdf
+
+- title: "The Lost Web ↗"
+  url: https://github.com/pzwang/lostweb
+  external: true

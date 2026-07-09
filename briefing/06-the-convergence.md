@@ -1,10 +1,5 @@
 # 6 · The Convergence — and Where the Seams Are
 
-*Standalone section of the [Unmoored Self briefing](00-overview.md). Source:
-Parts VII–VIII of [`the-unmoored-self.md`](../the-unmoored-self.md).*
-
----
-
 ## One interlocking system
 
 The forces described in sections 1–5 are not separate problems. They compound:

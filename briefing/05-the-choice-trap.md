@@ -1,10 +1,5 @@
 # 5 · The Choice Trap
 
-*Standalone section of the [Unmoored Self briefing](00-overview.md). Source:
-Part VI of [`the-unmoored-self.md`](../the-unmoored-self.md).*
-
----
-
 ## Freedom as the only sacred value
 
 Beneath the media environment, the institutional collapse, and the simulacrum

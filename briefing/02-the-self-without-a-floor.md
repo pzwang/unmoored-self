@@ -1,10 +1,5 @@
 # 2 · The Self Without a Floor
 
-*Standalone section of the [Unmoored Self briefing](00-overview.md). Source:
-Part III of [`the-unmoored-self.md`](../the-unmoored-self.md).*
-
----
-
 ## Taylor: the buffered self and its hidden subsidies
 
 Charles Taylor (*Sources of the Self*, 1989; *A Secular Age*, 2007) supplies

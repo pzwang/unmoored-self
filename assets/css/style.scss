@@ -18,3 +18,39 @@ small,
 a small {
   font-size: 14px;
 }
+
+/* Sidebar table of contents */
+nav.toc {
+  margin: 1.2em 0;
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    margin: 0;
+    padding: 0.18em 0;
+    line-height: 1.35;
+
+    a {
+      font-size: 14px;
+      color: #444;
+    }
+
+    &.sub {
+      padding-left: 16px;
+
+      a {
+        font-size: 13px;
+        color: #666;
+      }
+    }
+
+    &.active a {
+      font-weight: 700;
+      color: #111;
+    }
+  }
+}

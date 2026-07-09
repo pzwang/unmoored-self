@@ -1,15 +1,12 @@
 # 7 · Design Implications — From Diagnosis to Commitments
 
-*Standalone section of the [Unmoored Self briefing](00-overview.md). This
-section is a **translation layer**: the diagnosis comes from
-[`the-unmoored-self.md`](../the-unmoored-self.md); the axioms and commitments
-below are distilled from Peter's related design writing (the *Attention Crisis*
-essay, the Memetics notes, the Stoa talks, and the RELATIONS design doc that
+*This section is a **translation layer**: the diagnosis comes from
+[the essay](../the-unmoored-self.md); the axioms and commitments below are
+distilled from Peter's related design writing (the *Attention Crisis* essay,
+the Memetics notes, the Stoa talks, and the RELATIONS design doc that
 synthesizes them). Where the essay refuses solutions, this section takes the
 narrower, legitimate step: stating what any humane comms/community technology
 must and must not do.*
-
----
 
 ## First, what the diagnosis rules out
 

@@ -1,10 +1,5 @@
 # 3 · The Simulacrum Engine
 
-*Standalone section of the [Unmoored Self briefing](00-overview.md). Source:
-Part IV of [`the-unmoored-self.md`](../the-unmoored-self.md).*
-
----
-
 ## Baudrillard: when the map eats the territory
 
 Jean Baudrillard (*Simulacra and Simulation*, 1981) describes what happens when

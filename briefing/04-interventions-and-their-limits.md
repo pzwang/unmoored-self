@@ -1,10 +1,5 @@
 # 4 · Interventions and Their Limits
 
-*Standalone section of the [Unmoored Self briefing](00-overview.md). Source:
-Part V of [`the-unmoored-self.md`](../the-unmoored-self.md).*
-
----
-
 ## The Situationists: the right diagnosis, the right move, no way to scale
 
 Guy Debord (*Society of the Spectacle*, 1967) bridged Marx's critique of the

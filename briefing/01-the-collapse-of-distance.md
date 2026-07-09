@@ -1,10 +1,5 @@
 # 1 · The Electronic Collapse of Distance
 
-*Standalone section of the [Unmoored Self briefing](00-overview.md). Source:
-Part II of [`the-unmoored-self.md`](../the-unmoored-self.md).*
-
----
-
 ## McLuhan's global village — a warning, not a promise
 
 Marshall McLuhan's central insight (*Understanding Media*, 1964; *The Global
