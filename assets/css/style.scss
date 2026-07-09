@@ -1,0 +1,20 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Readability bump: theme default is 14px body / 28px h1 / 11px small.
+   Scaled ~28% per operator preference (2026-07-09). Em-based elements
+   (h2-h6, p, li) inherit from body and scale automatically. */
+body {
+  font-size: 18px;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+small,
+a small {
+  font-size: 14px;
+}

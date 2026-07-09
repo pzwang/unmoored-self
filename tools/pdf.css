@@ -1,0 +1,23 @@
+@page { size: letter; margin: 2.2cm 2.4cm; }
+body { font-family: "Palatino", "Georgia", serif; font-size: 15pt; line-height: 1.55;
+       color: #1a1a1a; max-width: 100%; margin: 0; }
+.titlepage { text-align: center; padding-top: 28vh; page-break-after: always; }
+.book-title { font-size: 44pt; margin-bottom: 0.2em; border: none; }
+.book-subtitle { font-size: 20pt; font-style: italic; color: #444; }
+.book-author { font-size: 18pt; margin-top: 3em; }
+.book-note { font-size: 12pt; color: #666; margin-top: 6em; }
+.part-divider { page-break-before: always; text-align: center; padding-top: 40vh;
+                font-size: 21pt; letter-spacing: 0.25em; color: #555; page-break-after: always; }
+.chapter { page-break-before: always; }
+h1 { font-size: 27pt; margin-top: 0.5em; line-height: 1.25; }
+h2 { font-size: 19pt; margin-top: 1.6em; }
+h3 { font-size: 16pt; }
+blockquote { border-left: 3px solid #999; margin-left: 0; padding-left: 1.2em;
+             color: #333; font-style: italic; }
+code, pre { font-family: "Menlo", monospace; font-size: 12pt; }
+pre { white-space: pre-wrap; background: #f6f6f6; padding: 0.8em; }
+table { border-collapse: collapse; font-size: 12pt; }
+th, td { border: 1px solid #bbb; padding: 0.35em 0.6em; text-align: left; }
+a { color: #1a4a7a; text-decoration: none; }
+hr { border: none; border-top: 1px solid #ccc; margin: 2em 20%; }
+img { max-width: 100%; }

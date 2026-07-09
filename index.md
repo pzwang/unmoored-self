@@ -23,7 +23,7 @@ essay's argument as a spoken piece.
 version; everything else derives from it.
 
 **If you prefer one file:** the
-[**self-contained PDF**](unmoored-self.pdf) (60 pages) collects the essay,
+[**self-contained PDF**](unmoored-self.pdf) (87 pages) collects the essay,
 the briefing suite, the audio mini-book, and the sources index.
 
 ## The briefing suite
