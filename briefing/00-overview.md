@@ -12,8 +12,7 @@ standalone chunk that can be read independently. An audio version is at
 
 ## Why you are reading this
 
-But "social media, minus the bad parts" is not a design
-target. The alienation was not a side effect of bad tuning; it is the product of a
+There is great potential and power in harnessing social effects with apps and phones.  But many of the most successful apps and platforms end up with harmful or toxic side effects, some more obvious that others. What if we want to design *good* social software?  This essay is an exposition of why "social media, minus the bad parts" is not a simple design target. The alienation was not a side effect of bad tuning; it is the product of a
 whole stack of forces, most of which pre-date the feed. If you don't see the whole
 stack, you may end up rebuilding the same machine with warmer colors.
 
